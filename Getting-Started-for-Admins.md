@@ -1,5 +1,3 @@
-# Getting Started for Admins
-
 ## Requirements
 
 ## Installation
