@@ -1,5 +1,3 @@
-# Service Guide for Users
-
 ## Dashboard Home
 
 ### Understanding copy information
