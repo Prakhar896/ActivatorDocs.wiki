@@ -1,0 +1,57 @@
+- Home
+- Getting Started for Admins
+    - Requirements
+    - Installation
+    - Using setup service
+    - Booting
+- Service Guide for Users
+    - Dashboard Home
+        - Understanding copy information
+        - Managing copies
+        - Implications of copy de-activation
+        - Updating your profile picture
+    - Security
+        - Attaching passwords
+        - Multi-Factor Autentication (MFA)
+        - Deleting your account
+    - Emails
+        - Linking an email
+        - Configuring email notifications
+    - HSN Aliasing
+        - Introduction
+        - How It Works
+        - Implications of aliasing an account
+        - Alias Redirects
+- Core Workflow
+    - Default products in the registry
+    - Copy Activation
+    - License Key Verification Requests
+    - Activation script and license key files
+- DatabaseInterface
+    - Introduction
+    - How It Works
+- Startup service
+    - Introduction
+    - Options
+- Emailing Services
+    - Setting up emailing
+        - Preparing your Google Account
+- IP Geolocation (Addon)
+    - Purpose
+    - How It Works
+- MFA Services (Addon)
+    - Introduction
+    - How It Works
+    - Setting It Up
+        - Preparing your RapidAPI account
+- Firebase RTDB (Addon)
+    - Introduction
+    - How It Works
+    - Setting It Up
+        - Preparing Google Firebase
+    - Cloud database strategies
+- OAPR (Addon)
+    - Introduction
+    - Setting It Up
+    - PRInteract script
+- Updater service
