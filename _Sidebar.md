@@ -1,10 +1,10 @@
 - [Home](Home)
 - [[Getting Started for Admins]]
-    - [[Requirements]]
+    - Requirements
     - Installation
     - Using setup service
     - Booting
-- Service Guide for Users
+- [[Service Guide for Users]]
     - Dashboard Home
         - Understanding copy information
         - Managing copies
@@ -22,36 +22,37 @@
         - How It Works
         - Implications of aliasing an account
         - Alias Redirects
-- Core Workflow
+- [[Core Workflow]]
     - Default products in the registry
     - Copy Activation
     - License Key Verification Requests
     - Activation script and license key files
-- DatabaseInterface
+- [[DatabaseInterface]]
     - Introduction
     - How It Works
-- Startup service
+- [[Startup service]]
     - Introduction
     - Options
-- Emailing Services
+- [[Emailing Services]]
     - Setting up emailing
         - Preparing your Google Account
-- IP Geolocation (Addon)
+- [[IP Geolocation (Addon)]]
     - Purpose
     - How It Works
-- MFA Services (Addon)
+- [[MFA Services (Addon)]]
     - Introduction
     - How It Works
     - Setting It Up
         - Preparing your RapidAPI account
-- Firebase RTDB (Addon)
+- [[Firebase RTDB (Addon)]]
     - Introduction
     - How It Works
     - Setting It Up
         - Preparing Google Firebase
     - Cloud database strategies
-- OAPR (Addon)
+- [[OAPR (Addon)]]
     - Introduction
     - Setting It Up
     - PRInteract script
-- Updater service
+- [[Updater Service]]
+    - How It Works
