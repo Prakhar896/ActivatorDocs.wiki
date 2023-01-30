@@ -1,6 +1,6 @@
 - [Home](Home)
 - [[Getting Started for Admins]]
-    - Requirements
+    - [[Requirements]]
     - Installation
     - Using setup service
     - Booting
