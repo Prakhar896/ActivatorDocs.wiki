@@ -1,5 +1,5 @@
 - [Home](Home)
-- Getting Started for Admins
+- [[Getting Started for Admins]]
     - Requirements
     - Installation
     - Using setup service
