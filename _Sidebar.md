@@ -1,4 +1,4 @@
-- [Home](Home.md)
+- [Home](Home)
 - Getting Started for Admins
     - Requirements
     - Installation
