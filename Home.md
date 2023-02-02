@@ -14,9 +14,4 @@ The dashboard is the main interface of Activator. It offers a unique and respons
 
 You can see details of your copies, remotely de-activate your copies, unlink blank products from your account, and much much more!
 
-## About this repo
-
-This repo contains the documentation for Activator. Please go to the [wiki](https://github.com/Prakhar896/ActivatorDocs/wiki) to learn more about Activator.
-
-
 Copyright © 2022-2023 Prakhar Trivedi
