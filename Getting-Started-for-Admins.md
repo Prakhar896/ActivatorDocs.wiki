@@ -74,3 +74,9 @@ Environment Variables Guide:
             1. `AdminKey` - Used by client requests to authenticate themselves and could also be used by admins to access admin endpoints of the system.
 
 ## Booting
+
+After you are done with the setup service, Activator is ready for boot! You can boot the system by running the startup service (`python startup.py`) and selecting the boot option (`1`).
+
+![Activator Booting](https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/gettingStartedForAdmins/booting.png?raw=true)
+
+> A screenshot of Activator booting. You should see all of the service add-ons initialize, if you enabled any, and the system booting and serving HTTP content.
