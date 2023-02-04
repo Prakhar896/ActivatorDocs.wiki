@@ -42,32 +42,30 @@ Here are the steps:
 
 ### Configuration Guide
 
-Environment Variables Guide:
+1) `RuntimePort` (Required) - The runtime port that the system will server HTTP content on.
 
-    1) `RuntimePort` (Required) - The runtime port that the system will server HTTP content on.
+2) `APP_SECRET_KEY` (Required) - A secret app key that the system uses for file storage.
 
-    2) `APP_SECRET_KEY` (Required) - A secret app key that the system uses for file storage.
+3) `ActivatorAPIKey` (Required) - An API key that will be used by the API service to authorised client requests and by JS files to connect to the system.
 
-    3) `ActivatorAPIKey` (Required) - An API key that will be used by the API service to authorised client requests and by JS files to connect to the system.
-
-    4) `EmailingServicesEnabled` (Optional Service Add-on) - When set to 'True', the system is granted permission to use its emailing services and send emails of various types to users.
-        If set to 'True', the following other variables are required for emailing services:
-            1. `ActivatorSystemEmail` - The @gmail.com email address given for the system to use to send out emails.
-            2. `ActivatorSystemEmailAppPassword` - The App Password for the Google Account associated with the email address.
+4) `EmailingServicesEnabled` (Optional Service Add-on) - When set to 'True', the system is granted permission to use its emailing services and send emails of various types to users.
+    If set to 'True', the following other variables are required for emailing services:
+        1. `ActivatorSystemEmail` - The @gmail.com email address given for the system to use to send out emails.
+        2. `ActivatorSystemEmailAppPassword` - The App Password for the Google Account associated with the email address.
     
-    5) `GeolocationEnabled` (Optional Service Add-on) - When set to 'True', the system is granted permission to use IP geolocation services to store geo data and display said data to users.
+5) `GeolocationEnabled` (Optional Service Add-on) - When set to 'True', the system is granted permission to use IP geolocation services to store geo data and display said data to users.
 
-    6) `FireRTDBEnabled` (Optional Service Add-on) - When set to 'True', the system connects to Firebase Realtime Database and stores data in it as a cloud database.
-        If set to 'True', a serviceAccountKey.json file must be at the root of the system folder.
-        Also, the following variable must be present as well:
-            1. `RTDB_URL` - The URL for the Firebase Realtime Database
+6) `FireRTDBEnabled` (Optional Service Add-on) - When set to 'True', the system connects to Firebase Realtime Database and stores data in it as a cloud database.
+    If set to 'True', a serviceAccountKey.json file must be at the root of the system folder.
+    Also, the following variable must be present as well:
+        1. `RTDB_URL` - The URL for the Firebase Realtime Database
     
-    7) `MSAuthEnabled` (Optional Service Add-on) - When set to 'True', the system's multi-factor authentication (MFA) services are enabled and users can add a MFA security layer to their accounts.
-        If set to 'True', the following other variable must also be present:
-            1. `RapidAPIKey` - The API key associated with your Rapid API account so the system can connect to the Microsoft Authenticator API.
+7) `MSAuthEnabled` (Optional Service Add-on) - When set to 'True', the system's multi-factor authentication (MFA) services are enabled and users can add a MFA security layer to their accounts.
+    If set to 'True', the following other variable must also be present:
+        1. `RapidAPIKey` - The API key associated with your Rapid API account so the system can connect to the Microsoft Authenticator API.
 
-    8) `RegistryAccessOpened` (Optional Service Add-on) - When set to 'True', Open-Access Product Registry services are enabled and authorised client requests to update the registry will be accepted.
-        If set to 'True', the following other variable must also be set:
-            1. `AdminKey` - Used by client requests to authenticate themselves and could also be used by admins to access admin endpoints of the system.
+8) `RegistryAccessOpened` (Optional Service Add-on) - When set to 'True', Open-Access Product Registry services are enabled and authorised client requests to update the registry will be accepted.
+    If set to 'True', the following other variable must also be set:
+        1. `AdminKey` - Used by client requests to authenticate themselves and could also be used by admins to access admin endpoints of the system.
 
 ## Booting
