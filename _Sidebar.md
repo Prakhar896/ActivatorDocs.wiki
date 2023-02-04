@@ -8,7 +8,6 @@
     - Dashboard Home
         - Understanding copy information
         - Managing copies
-        - Implications of copy de-activation
         - Updating your profile picture
     - Security
         - Attaching passwords

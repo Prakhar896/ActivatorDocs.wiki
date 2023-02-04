@@ -50,7 +50,19 @@ Do note that this action is irreversible. Please be very sure that you want to d
 
 When the copy makes its next license key verification request, the server will tell the copy that it has been de-activated and the license key of the copy will be deleted by the copy on the copy's system. The server will also remove the copy data from your account and the server records.
 
-### Implications of copy de-activation
+#### Deleting copies
+
+![Delete Copy Button](https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/serviceGuideForUsers/deleteCopyButton.png?raw=true)
+
+NOTE: You can only delete a copy after it has been de-activated.
+
+When you click on the delete copy button, a prompt will ask you for confirmation. When you type `y`, the copy will be deleted from your account and server records and the website will refresh.
+
+Do note that this action may result in the copy getting a "Copy Not Found" error when it makes its next license key verification request. This is because the copy will not be able to find its license key on the server. The copy will then have to be re-activated. To do this, delete the `licensekey.txt` file from the root of the copy folder and run the copy's code again.
+
+<img src="https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/serviceGuideForUsers/removeProduct.png?raw=true" alt="Delete Copy Button Screenshot" width="350px">
+
+If the product of the copy linked to your account is now empty, you can also unlink the product from your account by clicking on the `Remove Product` link. The website will then refresh. This does not prevent you from activating copies of that product in the future.
 
 ### Updating your profile picture
 
