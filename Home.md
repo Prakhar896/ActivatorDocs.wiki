@@ -36,6 +36,7 @@ Here's how it works step-by-step.
 
 > NOTE: None of your private information is divulged online during the activation process. All identifier generation is carried out on your computer only.
 
+
 **Using your Activator account:**
 1. If you did not already have an Activator account, one would have been automatically created for you when you activated your first copy. Each account is uniquely separated and based on your HSN.
 2. To log in to your Activator account, go to the `licensekey.txt` file in any of your activated copies' folder. It will contains a link to login to your Activator account.
