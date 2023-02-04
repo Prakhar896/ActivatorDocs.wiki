@@ -23,6 +23,7 @@ Whenever you run any copy of a product that conforms to Activator's Digital Righ
 
 Here's how it works step-by-step.
 
+
 **Activation Process:**
 1. The copy will check if a `licensekey.txt` file is present in the copy folder. If not, it will trigger the activation script.
 2. The copy will locate the latest online Activator server.
@@ -33,7 +34,14 @@ Here's how it works step-by-step.
 5. The copy submits these identifiers and requests for copy activation; the Activator server then gives it a unique license key that will be stored in a `licensekey.txt` file at the root of the copy folder.
 6. Program execution continues as normal.
 
-
 > NOTE: None of your private information is divulged online during the activation process. All identifier generation is carried out on your computer only.
+
+**Using your Activator account:**
+1. If you did not already have an Activator account, one would have been automatically created for you when you activated your first copy. Each account is uniquely separated and based on your HSN.
+2. To log in to your Activator account, go to the `licensekey.txt` file in any of your activated copies' folder. It will contains a link to login to your Activator account.
+3. Then, you can manage your copies and account from the dashboard.
+
+
+A more detailed user guide has been written in the [[Service Guide for Users]] page in this wiki.
 
 Copyright © 2022-2023 Prakhar Trivedi
