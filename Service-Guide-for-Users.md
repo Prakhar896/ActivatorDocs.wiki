@@ -6,7 +6,7 @@
 
 ### Understanding copy information
 
-![Copy Info Modal](https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/serviceGuideForUsers/copyInfoModal.png?raw=true)
+<img src="https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/serviceGuideForUsers/copyInfoModal.png?raw=true" alt="Copy Info Modal" width="350px">
 
 Each copy contains a lot of information that is displayed on a modal in the dashboard. Information such as activaton datetime, version, data about associated key verification requests (KVRs) and more is displayed to the user for an insight into the copy.
 
