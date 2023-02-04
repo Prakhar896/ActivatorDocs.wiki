@@ -28,10 +28,13 @@ git clone https://github.com/Prakhar896/Activator.git
 
 ## Using the setup service
 
-The Setup service (`setup.py` file) is a Python script that will allow you to interactively set-up Activator easily. We will not be running setup directly; we are going to run it thorugh the [[Startup service]].
+The Setup service (`setup.py` file) is a Python script that will allow you to interactively set-up Activator easily. We will not be running setup directly; we are going to run it through the [[Startup service]].
+
 
 
 <img src="https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/gettingStartedForAdmins/startupMenu.png?raw=true" alt="Startup Menu Screenshot" width="450px">
+
+> A screenshot of the startup menu that acts as a launchpad for all sub-systems and services.
 
 Here are the steps:
 
