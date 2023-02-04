@@ -32,6 +32,24 @@ A bunch of copy information is displayed as well in the `Copy Information` secti
 
 ### Managing copies
 
+One of the more powerful features of the Activator service is the ability to remotely manage copies. You can de-activate them and even delete them entirely from your account.
+
+#### De-activating Copies
+
+![De-activate Button Screenshot](https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/serviceGuideForUsers/deactivateButton.png?raw=true)
+
+> A screenshot of the de-activate button in the copy info modal in the Activator dashboard.
+
+To de-activate a copy, click on the `De-activate` button in the copy info modal. A secondary modal with a warning notice will appear to confirm this action.
+
+Click on `Confirm De-Activation` to finally de-activate the copy. After a few seconds of processing, the website will refresh and you should see that the copy has been de-activated in the dashboard.
+
+<img src="https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/serviceGuideForUsers/deactivatedCopyLink.png?raw=true" alt="Deactivated Copy Info Modal Link Screenshot" width="400px">
+
+Do note that this action is irreversible. Please be very sure that you want to de-activate the copy before you do so.
+
+When the copy makes its next license key verification request, the server will tell the copy that it has been de-activated and the license key of the copy will be deleted by the copy on the copy's system. The server will also remove the copy data from your account and the server records.
+
 ### Implications of copy de-activation
 
 ### Updating your profile picture
