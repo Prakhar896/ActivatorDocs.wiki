@@ -1,6 +1,22 @@
 ## Dashboard Home
 
+![Dashboard Home Screenshot](https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/dashboardHome.png?raw=true)
+
+> A screenshot of the dashboard of an Activator account with one copy of a product activated.
+
 ### Understanding copy information
+
+![Copy Info Modal](https://github.com/Prakhar896/ActivatorDocs/blob/main/wiki/img/serviceGuideForUsers/copyInfoModal.png?raw=true)
+
+Each copy contains a lot of information that is displayed on a modal in the dashboard. Information such as activaton datetime, version, data about associated key verification requests (KVRs) and more is displayed to the user for an insight into the copy.
+
+The data displayed is mainly split up into 2 sections: [Product Information](#product-info) and [Copy Information](#copy-info).
+
+#### Product Info
+
+In this
+
+#### Copy Info
 
 ### Managing copies
 
